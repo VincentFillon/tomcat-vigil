@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -n \"section\\\\|tab\\\\|panel\\\\|feature\\\\|//.*==\\\\|<%--\\\\|<h[1-3]\\\\|id=\"\"\\\\|class=\"\"l-\" \"c:/Users/vfillon/dev/Tools/TomcatVigil/tomcat-vigil.jsp\")",
+      "Bash(mvn package -q)",
+      "Bash(unzip -l target/tomcat-vigil.war)"
+    ]
+  }
+}

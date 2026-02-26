@@ -1,0 +1,139 @@
+26-Feb-2026 07:00:01.342 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name: Apache Tomcat/9.0.87
+26-Feb-2026 07:00:01.345 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built: Jan 15 2026 10:18:52 UTC
+26-Feb-2026 07:00:01.345 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 9.0.87.0
+26-Feb-2026 07:00:01.346 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name: Linux
+26-Feb-2026 07:00:01.346 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version: 5.15.0-107-generic
+26-Feb-2026 07:00:01.346 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture: amd64
+26-Feb-2026 07:00:01.347 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home: /usr/lib/jvm/java-11-openjdk-amd64
+26-Feb-2026 07:00:01.347 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version: 11.0.22+7
+26-Feb-2026 07:00:01.347 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor: Ubuntu
+26-Feb-2026 07:00:01.348 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME: /opt/tomcat
+26-Feb-2026 07:00:01.489 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [1.2.36] using APR version [1.7.2].
+26-Feb-2026 07:00:01.490 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR capabilities: IPv6 [true], sendfile [true], accept filters [false], random [true], UDS [true].
+26-Feb-2026 07:00:01.492 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent APR/OpenSSL configuration: useAprConnector [false], useOpenSSL [true]
+26-Feb-2026 07:00:01.498 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent OpenSSL successfully initialized [OpenSSL 3.0.2 15 Mar 2022]
+26-Feb-2026 07:00:01.612 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+26-Feb-2026 07:00:01.642 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [412] milliseconds
+26-Feb-2026 07:00:01.680 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+26-Feb-2026 07:00:01.680 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.87]
+26-Feb-2026 07:00:01.695 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [/opt/tomcat/webapps/invoiceapp.war]
+26-Feb-2026 07:00:02.134 INFO [main] org.springframework.web.context.ContextLoader.initWebApplicationContext Root WebApplicationContext: initialization started
+26-Feb-2026 07:00:02.287 INFO [main] org.springframework.context.support.AbstractApplicationContext.prepareRefresh Refreshing Root WebApplicationContext
+26-Feb-2026 07:00:02.501 INFO [main] com.zaxxer.hikari.HikariDataSource.<init> HikariPool-1 - Starting...
+26-Feb-2026 07:00:02.689 INFO [main] com.zaxxer.hikari.pool.HikariPool.checkFailFast HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4f8e5cde
+26-Feb-2026 07:00:02.690 INFO [main] com.zaxxer.hikari.HikariDataSource.<init> HikariPool-1 - Start completed.
+26-Feb-2026 07:00:02.814 INFO [main] org.hibernate.Version.logVersion HHH000412: Hibernate ORM core version 5.6.15.Final
+26-Feb-2026 07:00:03.102 INFO [main] org.hibernate.dialect.Dialect.<init> HHH000400: Using dialect: org.hibernate.dialect.MySQL8Dialect
+26-Feb-2026 07:00:03.445 INFO [main] org.hibernate.tool.hbm2ddl.SchemaValidator.validate HHH000229: Running schema validation
+26-Feb-2026 07:00:03.502 INFO [main] org.springframework.scheduling.concurrent.ThreadPoolTaskScheduler.initialize Initializing ExecutorService 'taskScheduler'
+26-Feb-2026 07:00:03.589 INFO [main] org.springframework.web.context.ContextLoader.initWebApplicationContext Root WebApplicationContext initialized in [1453] ms
+26-Feb-2026 07:00:03.712 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [/opt/tomcat/webapps/invoiceapp.war] has finished in [2017] ms
+26-Feb-2026 07:00:03.714 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [/opt/tomcat/webapps/ROOT]
+26-Feb-2026 07:00:03.751 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/opt/tomcat/webapps/ROOT] has finished in [37] ms
+26-Feb-2026 07:00:03.755 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+26-Feb-2026 07:00:03.771 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3129] milliseconds
+
+26-Feb-2026 07:00:12.003 INFO [http-nio-8080-exec-1] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter GET /invoiceapp/api/health - 200 OK (12ms) - 192.168.1.45
+26-Feb-2026 07:00:44.118 INFO [http-nio-8080-exec-3] com.example.invoiceapp.service.InvoiceService.findAll Listing invoices for user [jdupont] - 47 results in 34ms
+26-Feb-2026 07:01:02.334 INFO [http-nio-8080-exec-5] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter POST /invoiceapp/api/invoices - 201 Created (89ms) - 192.168.1.45
+26-Feb-2026 07:02:15.772 WARN [http-nio-8080-exec-2] com.example.invoiceapp.service.PdfService.generate PDF generation slow: invoice #INV-2026-0442 took 2341ms (threshold: 2000ms)
+26-Feb-2026 07:03:11.005 INFO [taskScheduler-1] com.example.invoiceapp.scheduler.CacheRefreshJob.run Refreshing product catalog cache: 1284 entries loaded in 412ms
+26-Feb-2026 07:04:33.891 WARN [http-nio-8080-exec-8] org.hibernate.engine.jdbc.spi.SqlExceptionHelper.logExceptions SQL Warning Code: 1292, SQLState: 22007
+Incorrect datetime value: '0000-00-00 00:00:00' for column 'archived_at' at row 1
+26-Feb-2026 07:04:33.892 WARN [http-nio-8080-exec-8] com.example.invoiceapp.repository.InvoiceRepository.findByReference Legacy record with null archived_at returned for ref [INV-2019-0031] — applying default
+26-Feb-2026 07:05:00.000 INFO [taskScheduler-2] com.example.invoiceapp.scheduler.HealthCheckJob.run Scheduled health check OK — DB: 3ms, cache: OK, disk: 68% used
+26-Feb-2026 07:07:48.223 ERROR [http-nio-8080-exec-4] com.example.invoiceapp.controller.InvoiceController.getById Unhandled exception while fetching invoice [id=8821]
+java.lang.NullPointerException: Cannot invoke "com.example.invoiceapp.model.Customer.getAddress()" because "customer" is null
+	at com.example.invoiceapp.service.InvoiceService.buildSummary(InvoiceService.java:214)
+	at com.example.invoiceapp.service.InvoiceService.findById(InvoiceService.java:187)
+	at com.example.invoiceapp.controller.InvoiceController.getById(InvoiceController.java:73)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:897)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:764)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:197)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:119)
+26-Feb-2026 07:07:48.229 INFO [http-nio-8080-exec-4] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter GET /invoiceapp/api/invoices/8821 - 500 Internal Server Error (18ms) - 192.168.1.102
+26-Feb-2026 07:09:01.554 INFO [http-nio-8080-exec-6] com.example.invoiceapp.service.ExportService.exportCsv CSV export requested by [mjacobs]: 312 rows, 0.9s
+26-Feb-2026 07:11:22.007 WARN [http-nio-8080-exec-7] com.zaxxer.hikari.pool.ProxyConnection.close Connection leak detected: a connection was borrowed 31212ms ago and never returned. Stack trace follows.
+	at com.example.invoiceapp.repository.ReportRepository.buildAnnualReport(ReportRepository.java:88)
+	at com.example.invoiceapp.service.ReportService.generateAnnual(ReportService.java:55)
+	at com.example.invoiceapp.controller.ReportController.annual(ReportController.java:41)
+26-Feb-2026 07:12:55.338 INFO [http-nio-8080-exec-2] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter GET /invoiceapp/api/invoices - 200 OK (28ms) - 192.168.1.45
+26-Feb-2026 07:14:10.782 ERROR [http-nio-8080-exec-9] com.example.invoiceapp.service.MailService.sendReminder Failed to send payment reminder for invoice #INV-2026-0389
+com.sun.mail.util.MailConnectException: Couldn't connect to host, port: smtp.example.internal, 587; timeout -1;
+  nested exception is:
+	java.net.ConnectException: Connection refused (Connection refused)
+	at com.sun.mail.smtp.SMTPTransport.openServer(SMTPTransport.java:2209)
+	at com.sun.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:740)
+	at javax.mail.Service.connect(Service.java:366)
+	at javax.mail.Service.connect(Service.java:246)
+	at com.example.invoiceapp.service.MailService.sendReminder(MailService.java:112)
+	at com.example.invoiceapp.scheduler.ReminderJob.run(ReminderJob.java:67)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+26-Feb-2026 07:14:10.783 WARN [http-nio-8080-exec-9] com.example.invoiceapp.scheduler.ReminderJob.run Reminder job: 1 failure(s) — will retry in 15 min
+26-Feb-2026 07:15:00.000 INFO [taskScheduler-1] com.example.invoiceapp.scheduler.CacheRefreshJob.run Refreshing product catalog cache: 1284 entries loaded in 388ms
+26-Feb-2026 07:18:07.114 WARN [http-nio-8080-exec-3] com.example.invoiceapp.security.JwtFilter.doFilter JWT token expiring soon for user [aleblanc] (expires in 312s) — issuing silent refresh
+26-Feb-2026 07:19:33.002 INFO [http-nio-8080-exec-1] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter PUT /invoiceapp/api/invoices/9104 - 200 OK (55ms) - 192.168.1.88
+26-Feb-2026 07:21:45.889 ERROR [http-nio-8080-exec-6] org.hibernate.engine.jdbc.spi.SqlExceptionHelper.logExceptions ERROR: Deadlock found when trying to get lock; try restarting transaction
+com.mysql.cj.jdbc.exceptions.MySQLTransactionRollbackException: Deadlock found when trying to get lock; try restarting transaction
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:124)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:953)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1092)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.persister.entity.AbstractEntityPersister.update(AbstractEntityPersister.java:3500)
+	at org.hibernate.persister.entity.AbstractEntityPersister.updateOrInsert(AbstractEntityPersister.java:3383)
+	at org.hibernate.event.internal.DefaultMergeEventListener.entityIsDetached(DefaultMergeEventListener.java:303)
+	at com.example.invoiceapp.service.InvoiceService.update(InvoiceService.java:251)
+	at com.example.invoiceapp.controller.InvoiceController.update(InvoiceController.java:98)
+26-Feb-2026 07:21:45.902 INFO [http-nio-8080-exec-6] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter PUT /invoiceapp/api/invoices/9098 - 500 Internal Server Error (203ms) - 192.168.1.45
+26-Feb-2026 07:24:18.440 INFO [http-nio-8080-exec-5] com.example.invoiceapp.service.InvoiceService.findAll Listing invoices for user [aleblanc] - 103 results in 41ms
+26-Feb-2026 07:25:00.001 INFO [taskScheduler-2] com.example.invoiceapp.scheduler.HealthCheckJob.run Scheduled health check OK — DB: 4ms, cache: OK, disk: 68% used
+26-Feb-2026 07:27:04.771 WARN [http-nio-8080-exec-4] com.example.invoiceapp.service.PdfService.generate PDF generation slow: invoice #INV-2026-0449 took 2788ms (threshold: 2000ms)
+26-Feb-2026 07:29:14.203 INFO [http-nio-8080-exec-8] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter GET /invoiceapp/api/invoices/export?format=xlsx - 200 OK (1203ms) - 192.168.1.102
+26-Feb-2026 07:30:00.000 INFO [taskScheduler-1] com.example.invoiceapp.scheduler.CacheRefreshJob.run Refreshing product catalog cache: 1286 entries loaded in 401ms
+26-Feb-2026 07:31:55.661 INFO [http-nio-8080-exec-7] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter DELETE /invoiceapp/api/invoices/draft/7741 - 204 No Content (9ms) - 192.168.1.88
+26-Feb-2026 07:33:09.117 WARN [http-nio-8080-exec-2] org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.logException Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in method public org.springframework.http.ResponseEntity<?> com.example.invoiceapp.controller.InvoiceController.create(com.example.invoiceapp.dto.InvoiceCreateRequest) with 2 errors: [Field error in object 'invoiceCreateRequest' on field 'amount': rejected value [null]; codes [NotNull.invoiceCreateRequest.amount,...]; default message [must not be null]] [Field error in object 'invoiceCreateRequest' on field 'customerId': rejected value [-1]; codes [Min.invoiceCreateRequest.customerId,...]; default message [must be greater than 0]] ]
+26-Feb-2026 07:33:09.118 INFO [http-nio-8080-exec-2] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter POST /invoiceapp/api/invoices - 400 Bad Request (7ms) - 192.168.1.45
+26-Feb-2026 07:35:22.005 INFO [http-nio-8080-exec-1] com.example.invoiceapp.service.InvoiceService.create Invoice #INV-2026-0451 created by [jdupont] for customer [C-0077] — amount: 1 840,00 €
+26-Feb-2026 07:37:48.334 ERROR [http-nio-8080-exec-3] com.example.invoiceapp.service.StorageService.upload File upload failed: disk quota exceeded on /opt/tomcat/uploads
+java.io.IOException: No space left on device
+	at java.io.FileOutputStream.writeBytes(Native Method)
+	at java.io.FileOutputStream.write(FileOutputStream.java:326)
+	at com.example.invoiceapp.service.StorageService.upload(StorageService.java:77)
+	at com.example.invoiceapp.controller.AttachmentController.upload(AttachmentController.java:54)
+26-Feb-2026 07:37:48.336 INFO [http-nio-8080-exec-3] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter POST /invoiceapp/api/attachments - 507 Insufficient Storage (14ms) - 192.168.1.45
+26-Feb-2026 07:40:00.000 INFO [taskScheduler-1] com.example.invoiceapp.scheduler.CacheRefreshJob.run Refreshing product catalog cache: 1286 entries loaded in 396ms
+26-Feb-2026 07:41:33.229 WARN [http-nio-8080-exec-9] com.example.invoiceapp.security.RateLimitFilter.doFilter Rate limit reached for IP [192.168.1.45]: 102 requests in the last 60s (threshold: 100)
+26-Feb-2026 07:43:07.554 INFO [http-nio-8080-exec-5] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter GET /invoiceapp/api/invoices?page=0&size=25&sort=date,desc - 200 OK (33ms) - 192.168.1.88
+26-Feb-2026 07:45:00.001 INFO [taskScheduler-2] com.example.invoiceapp.scheduler.HealthCheckJob.run Scheduled health check OK — DB: 3ms, cache: OK, disk: 71% used
+26-Feb-2026 07:45:00.002 WARN [taskScheduler-2] com.example.invoiceapp.scheduler.HealthCheckJob.run Disk usage above warning threshold: 71% (warning at 70%)
+26-Feb-2026 07:47:11.880 INFO [http-nio-8080-exec-6] com.example.invoiceapp.service.InvoiceService.findAll Listing invoices for user [mjacobs] - 8 results in 22ms
+26-Feb-2026 07:48:02.009 INFO [http-nio-8080-exec-4] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter GET /invoiceapp/api/stats/monthly?year=2026 - 200 OK (278ms) - 192.168.1.102
+26-Feb-2026 07:50:15.447 FATAL [http-nio-8080-exec-7] com.example.invoiceapp.service.AuditService.persist Audit trail persistence failed — database connection pool exhausted. Audit records may be lost.
+com.zaxxer.hikari.pool.HikariPool$PoolInitializationException: Failed to obtain connection from data source
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:576)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:115)
+	at com.example.invoiceapp.service.AuditService.persist(AuditService.java:93)
+	at com.example.invoiceapp.aop.AuditAspect.afterReturning(AuditAspect.java:47)
+	... 42 more
+26-Feb-2026 07:50:15.450 ERROR [http-nio-8080-exec-7] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter POST /invoiceapp/api/invoices/9112/send - 503 Service Unavailable (5012ms) - 192.168.1.45
+26-Feb-2026 07:50:32.771 INFO [http-nio-8080-exec-8] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter GET /invoiceapp/api/health - 200 OK (8ms) - 192.168.1.9
+26-Feb-2026 07:51:45.003 INFO [http-nio-8080-exec-2] com.example.invoiceapp.service.InvoiceService.findAll Listing invoices for user [jdupont] - 52 results in 37ms
+26-Feb-2026 07:53:20.116 WARN [http-nio-8080-exec-1] com.zaxxer.hikari.pool.HikariPool.logPoolState HikariPool-1 - Pool stats (total=10, active=10, idle=0, waiting=3) — pool is saturated
+26-Feb-2026 07:53:20.118 INFO [http-nio-8080-exec-1] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter GET /invoiceapp/api/invoices/9089 - 200 OK (1892ms) - 192.168.1.102
+26-Feb-2026 07:55:00.000 INFO [taskScheduler-2] com.example.invoiceapp.scheduler.HealthCheckJob.run Scheduled health check OK — DB: 48ms, cache: OK, disk: 71% used
+26-Feb-2026 07:55:00.001 WARN [taskScheduler-2] com.example.invoiceapp.scheduler.HealthCheckJob.run DB response time degraded: 48ms (normal < 10ms)
+26-Feb-2026 07:58:44.667 INFO [http-nio-8080-exec-3] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter GET /invoiceapp/api/invoices - 200 OK (29ms) - 192.168.1.88
+26-Feb-2026 08:00:00.001 INFO [taskScheduler-1] com.example.invoiceapp.scheduler.CacheRefreshJob.run Refreshing product catalog cache: 1289 entries loaded in 422ms
+26-Feb-2026 08:01:12.334 INFO [http-nio-8080-exec-9] com.example.invoiceapp.service.InvoiceService.create Invoice #INV-2026-0452 created by [aleblanc] for customer [C-0134] — amount: 550,00 €
+26-Feb-2026 08:03:07.889 ERROR [http-nio-8080-exec-4] com.example.invoiceapp.service.InvoiceService.delete Cannot delete invoice #INV-2026-0388: status is SENT, only DRAFT invoices can be deleted
+java.lang.IllegalStateException: Invoice #INV-2026-0388 cannot be deleted: current status [SENT] does not allow deletion
+	at com.example.invoiceapp.service.InvoiceService.delete(InvoiceService.java:302)
+	at com.example.invoiceapp.controller.InvoiceController.delete(InvoiceController.java:118)
+26-Feb-2026 08:03:07.890 INFO [http-nio-8080-exec-4] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter DELETE /invoiceapp/api/invoices/9388 - 409 Conflict (6ms) - 192.168.1.45
+26-Feb-2026 08:05:00.001 INFO [taskScheduler-2] com.example.invoiceapp.scheduler.HealthCheckJob.run Scheduled health check OK — DB: 5ms, cache: OK, disk: 71% used
+26-Feb-2026 08:08:55.112 INFO [http-nio-8080-exec-5] com.example.invoiceapp.filter.RequestLoggingFilter.doFilter GET /invoiceapp/api/invoices?status=OVERDUE - 200 OK (61ms) - 192.168.1.102
